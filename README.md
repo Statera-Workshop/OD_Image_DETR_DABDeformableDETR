@@ -41,7 +41,7 @@ split is not used for model selection. Convergence threshold for this series: mA
 
 | mAP50 (default run) | Seeds at 30 epochs | Status |
 | --- | --- | --- |
-| **0.9519** | 0.949 - 0.952 (n=2) | converged |
+| **0.9519** | 0.949 - 0.956 (n=3) | converged |
 
 All runs (sizes, seeds, 60-epoch runs):
 
@@ -49,6 +49,7 @@ All runs (sizes, seeds, 60-epoch runs):
 | --- | --- | --- | --- | --- | --- |
 | `DABDeformableDETR` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 0 | 0.952 |
 | `DABDeformableDETR__s1` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 1 | 0.949 |
+| `DABDeformableDETR__s2` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 2 | 0.956 |
 
 Per-run records: `results/*.json` (config, init checkpoint, epochs, seed, upstream commit).
 
