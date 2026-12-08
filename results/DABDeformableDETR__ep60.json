@@ -1,0 +1,11 @@
+{
+ "model": "DABDeformableDETR__ep60",
+ "mAP50": 0.9489,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/dab_deformable_detr/configs/dab_deformable_detr_r50_50ep.py",
+ "init": "dab_deformable_detr_r50_50ep_49AP.pth",
+ "epochs": 60,
+ "seed": 0,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}

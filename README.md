@@ -50,6 +50,7 @@ All runs (sizes, seeds, 60-epoch runs):
 | `DABDeformableDETR` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 0 | 0.952 |
 | `DABDeformableDETR__s1` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 1 | 0.949 |
 | `DABDeformableDETR__s2` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 30 | 2 | 0.956 |
+| `DABDeformableDETR__ep60` | default | `dab_deformable_detr_r50_50ep_49AP.pth` | 60 | 0 | 0.949 |
 
 Per-run records: `results/*.json` (config, init checkpoint, epochs, seed, upstream commit).
 
